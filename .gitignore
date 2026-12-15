@@ -1,0 +1,11 @@
+# Never commit client data or local files
+*.xlsx
+*.xls
+*.csv
+*.docx
+*.pdf
+*.png
+*.jpg
+.env
+.vscode/
+.DS_Store
